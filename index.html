@@ -12,24 +12,32 @@
     </form>
     <script>
         //Variables
-        let nombre = "Omar";
-        let edad = 18;
-        let hobby = "programar";
+        let nombre = "Omar";      // Creamos una variable llamada 'nombre' y le asignamos el valor "Omar". 
+        let edad = 18;       
+        let hobby = "programar"; 
 
         //Seleccionar div
-        let tarjeta = document.querySelector("#tarjeta");
-        console.log()
+        let tarjeta = document.querySelector("#tarjeta"); 
+        // Aquí usamos 'document.querySelector' para buscar en el HTML un elemento que tenga el id="tarjeta".
+        // El resultado se guarda en la variable 'tarjeta'. Ahora podemos manipular ese div desde JS.
+        console.log() //Ver div en consola i verificar selección. console.log(tarjeta)
 
         //Muestra la info dentro del div
-        tarjeta.innerHTML = "Paco";
+        tarjeta.innerHTML = "Paco";  // 'innerHTML' permite cambiar lo que está escrito dentro del div. 
 
         //Cambiar clase del div
-        tarjeta.classList.remove("sombra");
-        tarjeta.classList.add("fondo");
-        
-        //input
-        let input = document.querySelector("#input")
-        input.value = tarjeta.innerHTML; //el contenido de div se escribe al input
+        tarjeta.classList.remove("sombra"); 
+        // 'classList' nos permite manipular las clases CSS del div. 
+        tarjeta.classList.add("fondo");     
+
+
+        //Capturar en HTML ellemento de HTML
+        let input = document.querySelector("#input")  
+        // Buscamos en el HTML el input con id="input" y lo guardamos en la variable 'input'.
+
+        input.value = tarjeta.innerHTML; 
+        // La propiedad 'value' de un input es lo que aparece escrito dentro de él. 
+        // Aquí le estamos diciendo: "pon el contenido del div 'tarjeta' dentro del input".
     </script>
 </body>
 </html>
