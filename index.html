@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="cuadro sombra" id="tarjeta"></div>
+    <form action="text">
+        <input id="input" type="text">
+    </form>
+    <script>
+        //Variables
+        let nombre = "Omar";
+        let edad = 18;
+        let hobby = "programar";
+
+        //Seleccionar div
+        let tarjeta = document.querySelector("#tarjeta");
+        console.log()
+
+        //Muestra la info dentro del div
+        tarjeta.innerHTML = "Nombre: " + nombre + "<br>Edad: " + edad + "<br>Hobby: " + hobby;
+
+        //Cambiar clase del div
+        tarjeta.classList.remove("sombra");
+        tarjeta.classList.add("fondo");
+        
+        //input
+        let input = document.querySelector("#input")
+        input.value = tarjeta.innerHTML; //el contenido de div se escribe al input
+    </script>
+</body>
+</html>
